@@ -1,0 +1,21 @@
+{
+  "version": "0.1.0",
+  "indexedAt": "2026-03-17T12:25:46Z",
+  "projectHash": "fb68f535195cf47053831294aa90f24f86e768138ba7bad105ef8c9fa152a971",
+  "fileCount": 3,
+  "duration": "1ms",
+  "files": {
+    "main.pb": {
+      "mtime": "2026-03-17T12:21:06Z",
+      "size": 533
+    },
+    "types.pbi": {
+      "mtime": "2026-03-17T12:17:42Z",
+      "size": 269
+    },
+    "utils.pbi": {
+      "mtime": "2026-03-17T12:17:46Z",
+      "size": 690
+    }
+  }
+}

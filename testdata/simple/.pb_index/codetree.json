@@ -1,0 +1,155 @@
+{
+  "main.pb": {
+    "type": "source",
+    "procedures": {
+      "Main": {
+        "line": 19,
+        "endLine": 32,
+        "returnType": ".i",
+        "params": ""
+      }
+    },
+    "structures": {},
+    "enumerations": {
+      "_anonymous": {
+        "line": 13,
+        "values": [
+          "#ITEM_NONE",
+          "#ITEM_FILE",
+          "#ITEM_FOLDER"
+        ]
+      }
+    },
+    "constants": {
+      "#APP_VERSION": {
+        "line": 7,
+        "value": "\"1.0.0\""
+      },
+      "#MAX_ITEMS": {
+        "line": 8,
+        "value": "100"
+      }
+    },
+    "macros": {},
+    "interfaces": {},
+    "modules": {},
+    "prototypes": {},
+    "globals": {
+      "g_AppRunning": {
+        "line": 10,
+        "type": ".i"
+      },
+      "g_ItemCount": {
+        "line": 11,
+        "type": ".i"
+      }
+    },
+    "includes": [
+      {
+        "line": 4,
+        "path": "types.pbi",
+        "directive": "XIncludeFile"
+      },
+      {
+        "line": 5,
+        "path": "utils.pbi",
+        "directive": "XIncludeFile"
+      }
+    ]
+  },
+  "types.pbi": {
+    "type": "include",
+    "procedures": {},
+    "structures": {
+      "AppConfig": {
+        "line": 12,
+        "endLine": 17,
+        "fields": [
+          "Title.s",
+          "Version.s",
+          "MaxItems.i",
+          "Debug.i"
+        ],
+        "extends": ""
+      },
+      "ItemInfo": {
+        "line": 5,
+        "endLine": 10,
+        "fields": [
+          "Name.s",
+          "Type.i",
+          "Size.q",
+          "Modified.i"
+        ],
+        "extends": ""
+      }
+    },
+    "enumerations": {},
+    "constants": {
+      "#MAX_NAME_LEN": {
+        "line": 3,
+        "value": "256"
+      }
+    },
+    "macros": {},
+    "interfaces": {
+      "IProcessor": {
+        "line": 19,
+        "endLine": 22,
+        "methods": [
+          "Process(*item.ItemInfo)",
+          "GetStatus.i()"
+        ],
+        "extends": ""
+      }
+    },
+    "modules": {},
+    "prototypes": {},
+    "globals": {},
+    "includes": []
+  },
+  "utils.pbi": {
+    "type": "include",
+    "procedures": {
+      "FormatSize": {
+        "line": 26,
+        "endLine": 34,
+        "returnType": ".s",
+        "params": "bytes.q"
+      },
+      "ProcessItem": {
+        "line": 9,
+        "endLine": 24,
+        "returnType": ".i",
+        "params": "*item.ItemInfo"
+      }
+    },
+    "structures": {},
+    "enumerations": {},
+    "constants": {},
+    "macros": {
+      "LogMessage": {
+        "line": 5,
+        "endLine": 7,
+        "params": "msg"
+      }
+    },
+    "interfaces": {},
+    "modules": {},
+    "prototypes": {
+      "CallbackProto": {
+        "line": 36,
+        "returnType": ".i",
+        "params": "value.i"
+      }
+    },
+    "globals": {},
+    "includes": [
+      {
+        "line": 3,
+        "path": "types.pbi",
+        "directive": "XIncludeFile"
+      }
+    ]
+  }
+}

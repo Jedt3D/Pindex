@@ -1,0 +1,37 @@
+{
+  "projectName": "simple",
+  "rootDir": "/Users/worajedt/PureBasic_Projects/pindex/testdata/simple",
+  "files": [
+    {
+      "path": "main.pb",
+      "type": "source",
+      "sizeBytes": 533,
+      "modTime": "2026-03-17T12:21:06Z",
+      "lineCount": 34,
+      "sha256": "8f8e297d4b95e3f70f3f8c94e2d8c4b07a7bf7d4b930a5d8078dd556cad44834"
+    },
+    {
+      "path": "types.pbi",
+      "type": "include",
+      "sizeBytes": 269,
+      "modTime": "2026-03-17T12:17:42Z",
+      "lineCount": 22,
+      "sha256": "315d11822eec521f8d6062c04a6ef6464ab0b528b913c1ceafe1147df76bde0d"
+    },
+    {
+      "path": "utils.pbi",
+      "type": "include",
+      "sizeBytes": 690,
+      "modTime": "2026-03-17T12:17:46Z",
+      "lineCount": 36,
+      "sha256": "3ec25b8219548e3f0bb5c93ad8fb224391c842bc81a950ecf9dc4da6ac62b43b"
+    }
+  ],
+  "stats": {
+    "totalFiles": 3,
+    "sourceFiles": 1,
+    "includeFiles": 2,
+    "formFiles": 0,
+    "totalLines": 92
+  }
+}

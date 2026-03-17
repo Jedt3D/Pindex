@@ -1,0 +1,28 @@
+{
+  "includes": {
+    "main.pb": [
+      "types.pbi",
+      "utils.pbi"
+    ],
+    "utils.pbi": [
+      "types.pbi"
+    ]
+  },
+  "reverse": {
+    "types.pbi": [
+      "main.pb",
+      "utils.pbi"
+    ],
+    "utils.pbi": [
+      "main.pb"
+    ]
+  },
+  "interfaces": {
+    "IProcessor": {
+      "extends": "",
+      "line": 19,
+      "file": "types.pbi"
+    }
+  },
+  "modules": {}
+}

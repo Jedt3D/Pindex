@@ -1,0 +1,11 @@
+; PureBasic form file
+; Window definitions and gadgets
+
+Global Window_Main.i
+
+Procedure OpenWindow_Main()
+  Window_Main = OpenWindow(#PB_Any, 100, 100, 640, 480, "Main Window")
+  ButtonGadget(#PB_Any, 10, 10, 100, 30, "Click Me")
+  ListViewGadget(#PB_Any, 10, 50, 300, 400)
+  StringGadget(#PB_Any, 320, 50, 300, 25, "")
+EndProcedure
